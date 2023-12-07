@@ -4,3 +4,4 @@ Download the new version of Firebird ODBC v3.0.0 Beta for Windows and test it. P
 
 
 [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13545656/dll.zip)
+[dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13597668/dll.zip)
