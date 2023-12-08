@@ -5,8 +5,10 @@ Download the new version of Firebird ODBC v3.0.0 Beta for Windows and test it. P
 The zip archives below contain both win32 & x64 debug and release versions, dlls & installers.
 
 **ATTENTION!**
-* Dll name is changed to FirebirdODBC.dll
-* Driver name is changed to "Firebird ODBC Driver"
+* Dll name is changed to FirebirdODBC.dll;
+* Driver name is changed to "Firebird ODBC Driver";
+* The new driver will be installed in a separate folder ({Program Files}\Firebird\Firebird_ODBC_3 actually) and can be safely uninstalled if necessary.
+ 
 
 So, if you want to create the DSN using the new driver edition, you should select "Firebird ODBC Driver". Your DSNs associated with the current driver version ("Firebird/Interbase(r) driver") will continue to work and will not be affected by installing a new driver.
 
