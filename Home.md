@@ -10,7 +10,7 @@ The zip archives below contain both win32 & x64 debug and release versions, dlls
 * The new driver will be installed in a separate folder ({Program Files}\Firebird\Firebird_ODBC_3 actually) and can be safely uninstalled if necessary.
  
 
-So, if you want to create the DSN using the new driver edition, you should select "Firebird ODBC Driver". Your DSNs associated with the current driver version ("Firebird/Interbase(r) driver") will continue to work and will not be affected by installing a new driver.
+So, if you want to create a DSN using the new driver edition, you should select "Firebird ODBC Driver". Your DSNs associated with the current driver version ("Firebird/Interbase(r) driver") will continue to work and will not be affected by installing a new driver.
 
 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13618479/installers.zip)
 
