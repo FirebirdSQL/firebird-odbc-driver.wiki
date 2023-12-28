@@ -12,9 +12,15 @@ The zip archives below contain both win32 & x64 debug and release versions, dlls
 
 So, if you want to create a DSN using the new driver edition, you should select "Firebird ODBC Driver". Your DSNs associated with the current driver version ("Firebird/Interbase(r) driver") will continue to work and will not be affected by installing a new driver.
 
-[installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772321/installers.zip)
+**The recent build:**
 
-[dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772327/dll.zip)
+Build 3.0.0.3 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13785894/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13785907/dll.zip)
+
+***
+**Previous builds:**
+
+* Build 3.0.0.2 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772321/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772327/dll.zip)
 
 _P.S. If, more than aspirations, your antivirus detects malware in the install packeges, be sure - it's a False Positive, related to InnoSetup issues. The latest packages have been checked by VirusTotal and are clean._
 _However, please notify me immediately if your antivirus has any problems with them._
+
