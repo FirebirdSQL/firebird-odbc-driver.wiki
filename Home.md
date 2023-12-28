@@ -21,6 +21,6 @@ Build 3.0.0.3 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driv
 
 * Build 3.0.0.2 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772321/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/13772327/dll.zip)
 
-_P.S. If, more than aspirations, your antivirus detects malware in the install packeges, be sure - it's a False Positive, related to InnoSetup issues. The latest packages have been checked by VirusTotal and are clean._
+_P.S. If, more than aspirations, your antivirus detects malware in the install packeges, be sure - it's a False Positive, related to InnoSetup issues. All the packages have been checked by VirusTotal and are clean._
 _However, please notify me immediately if your antivirus has any problems with them._
 
