@@ -15,7 +15,7 @@ So, if you want to create a DSN using the new driver edition, you should select 
 **The recent build:**
 
 Build 3.0.0.10
-[installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968256/installers.zip)
+[installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
 
 ***
 
