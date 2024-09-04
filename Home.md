@@ -1,8 +1,8 @@
-# Download beta version Firebird-ODBC version 3.0
+# Download RC version Firebird-ODBC version 3.0
 
-Download the new version of Firebird ODBC v3.0.0 Beta for Windows and test it. Please note, this version is only for Firebird clients 3.0 and later. If you have fbclient.dll from 2.5 or older version, it will not work.
+Download the new version of Firebird ODBC v3.0.0 Release Candidate for Windows & Linux and test it. Please note, this version is only for Firebird clients 3.0 and later. If you have fbclient.dll from 2.5 or older version, it will not work.
 
-The zip archives below contain both win32 & x64 debug and release versions, dlls & installers.
+The zip archives below contain both win32 & x64 debug and release versions, dlls & installers, and Linux shared and static libs.
 
 **ATTENTION!**
 * Dll name was changed to FirebirdODBC.dll;
@@ -14,12 +14,14 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 **The recent build:**
 
-Build 3.0.0.10
-[installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
+Build 3.0.0.11
+* [Windows](https://github.com/FirebirdSQL/firebird-odbc-driver/actions/runs/10705194509/artifacts/1891984939)
+* [Linux](https://github.com/FirebirdSQL/firebird-odbc-driver/actions/runs/10705194518/artifacts/1891959862)
 
 ***
 
 **Previous builds:**
+* Build 3.0.0.10 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
 * Build 3.0.0.9 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524827/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524831/dll.zip)
 * Build 3.0.0.8 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332145/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332147/dll.zip)
 * Build 3.0.0.7 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14209848/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14209852/dll.zip)
