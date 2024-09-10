@@ -1,6 +1,6 @@
-# Download RC version Firebird-ODBC version 3.0
+# Download Firebird-ODBC version 3.0
 
-Download the new version of Firebird ODBC v3.0.0 Release Candidate for Windows & Linux and test it. Please note, this version is only for Firebird clients 3.0 and later. If you have fbclient.dll from 2.5 or older version, it will not work.
+Download the new version of Firebird ODBC v3.0.0 Release for Windows & Linux and test it. Please note, this version is only for Firebird clients 3.0 and later. If you have fbclient.dll from 2.5 or older version, it will not work.
 
 The zip archives below contain both win32 & x64 debug and release versions, dlls & installers, and Linux shared and static libs.
 
