@@ -21,7 +21,7 @@ Build 3.0.0.12
 ***
 
 **Previous builds:**
-* Build 3.0.0.11 [Windows](https://github.com/user-attachments/files/17164132/win_installers.zip) [Linux](https://github.com/user-attachments/files/17164153/linux_libs.zip)
+* Build 3.0.0.11 [Windows](https://github.com/user-attachments/files/17164132/win_installers.zip) [Linux](https://github.com/user-attachments/files/17164153/linux_libs.zip)   **RELEASE_3.0.0**
 * Build 3.0.0.10 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
 * Build 3.0.0.9 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524827/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524831/dll.zip)
 * Build 3.0.0.8 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332145/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332147/dll.zip)
