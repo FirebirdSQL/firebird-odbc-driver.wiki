@@ -14,13 +14,14 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 **The recent build:**
 
-Build 3.0.0.12
-* [Windows](https://github.com/user-attachments/files/17165477/win_installers.zip)
-* [Linux](https://github.com/user-attachments/files/17165509/linux_libs.zip)
+Build 3.0.0.14
+
+[Linux](https://github.com/user-attachments/files/17791874/linux_libs.zip)
 
 ***
 
 **Previous builds:**
+* Build 3.0.0.12 [Windows](https://github.com/user-attachments/files/17165477/win_installers.zip) [Linux](https://github.com/user-attachments/files/17165509/linux_libs.zip) 
 * Build 3.0.0.11 [Windows](https://github.com/user-attachments/files/17164132/win_installers.zip) [Linux](https://github.com/user-attachments/files/17164153/linux_libs.zip)   **RELEASE_3.0.0**
 * Build 3.0.0.10 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
 * Build 3.0.0.9 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524827/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524831/dll.zip)
