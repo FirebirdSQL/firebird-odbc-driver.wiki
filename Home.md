@@ -15,7 +15,7 @@ So, if you want to create a DSN using the new driver edition, you should select 
 **The recent build:**
 
 Build 3.0.0.14
-
+[Windows](https://github.com/user-attachments/files/17791899/win_installers.zip)
 [Linux](https://github.com/user-attachments/files/17791874/linux_libs.zip)
 
 ***
