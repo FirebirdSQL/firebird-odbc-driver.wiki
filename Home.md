@@ -16,7 +16,8 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 Build 3.0.0.16
 [Windows](https://github.com/user-attachments/files/19207749/win_installers.zip)
-[Linux](https://github.com/user-attachments/files/19207739/linux_libs.zip)
+[Linux_x86-64](https://github.com/user-attachments/files/19207739/linux_libs.zip)
+[Linux_ARM64](https://github.com/user-attachments/files/19210460/linux_arm64_libs.zip)
 
 <!-- This version does not include ARM64 build patch Issue#240 -->
 <!-- [Windows](https://github.com/user-attachments/files/18166744/win_installers.zip) -->
