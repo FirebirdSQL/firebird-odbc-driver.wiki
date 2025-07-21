@@ -14,21 +14,19 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 **The recent build:**
 
-Build 3.0.0.16
-[Windows](https://github.com/user-attachments/files/19207749/win_installers.zip)
-[Linux_x86-64](https://github.com/user-attachments/files/19207739/linux_libs.zip)
-[Linux_ARM64](https://github.com/user-attachments/files/19210460/linux_arm64_libs.zip)
-
-<!-- This version does not include ARM64 build patch Issue#240 -->
-<!-- [Windows](https://github.com/user-attachments/files/18166744/win_installers.zip) -->
-<!-- [Linux](https://github.com/user-attachments/files/18166826/linux_libs.zip) -->
-
+Build 3.0.1.18
+[Windows](https://github.com/user-attachments/files/21344441/win_installers.zip)
+[Linux_x86-64](https://github.com/user-attachments/files/21344448/linux_libs.zip)
+[Linux_ARM64](https://github.com/user-attachments/files/21344459/linux_arm64_libs.zip)
+[**RELEASE_3.0.1**](https://github.com/FirebirdSQL/firebird-odbc-driver/releases/tag/v3-0-1-release)
 ***
 
 **Previous builds:**
+
+* Build 3.0.0.16 [Windows](https://github.com/user-attachments/files/19207749/win_installers.zip) [Linux_x86-64](https://github.com/user-attachments/files/19207739/linux_libs.zip) [Linux_ARM64](https://github.com/user-attachments/files/19210460/linux_arm64_libs.zip)
 * Build 3.0.0.15 [Windows](https://github.com/user-attachments/files/18010922/win_installers.zip) [Linux](https://github.com/user-attachments/files/18010867/linux_libs.zip)
 * Build 3.0.0.12 [Windows](https://github.com/user-attachments/files/17165477/win_installers.zip) [Linux](https://github.com/user-attachments/files/17165509/linux_libs.zip) 
-* Build 3.0.0.11 [Windows](https://github.com/user-attachments/files/17164132/win_installers.zip) [Linux](https://github.com/user-attachments/files/17164153/linux_libs.zip)   **RELEASE_3.0.0**
+* Build 3.0.0.11 [Windows](https://github.com/user-attachments/files/17164132/win_installers.zip) [Linux](https://github.com/user-attachments/files/17164153/linux_libs.zip)   [**RELEASE_3.0.0**](https://github.com/FirebirdSQL/firebird-odbc-driver/releases/tag/v3-0-0-release)
 * Build 3.0.0.10 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14968451/installers.zip)
 * Build 3.0.0.9 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524827/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14524831/dll.zip)
 * Build 3.0.0.8 [installers.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332145/installers.zip) [dll.zip](https://github.com/FirebirdSQL/firebird-odbc-driver/files/14332147/dll.zip)
