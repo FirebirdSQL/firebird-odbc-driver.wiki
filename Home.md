@@ -16,6 +16,7 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 Build 3.0.1.18
 [Windows](https://github.com/user-attachments/files/21344441/win_installers.zip) |
+[Windows_ARM64](https://github.com/user-attachments/files/21375406/win_arm64_installers.zip) |
 [Linux_x86-64](https://github.com/user-attachments/files/21344448/linux_libs.zip) |
 [Linux_ARM64](https://github.com/user-attachments/files/21344459/linux_arm64_libs.zip) |>
 [**RELEASE_3.0.1**](https://github.com/FirebirdSQL/firebird-odbc-driver/releases/tag/v3-0-1-release)
