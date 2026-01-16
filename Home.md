@@ -14,15 +14,21 @@ So, if you want to create a DSN using the new driver edition, you should select 
 
 **The recent build:**
 
-Build 3.0.1.20
+Build 3.0.1.21
+[Windows](https://github.com/user-attachments/files/24675532/win_installers.zip) |
+[Windows_ARM64](https://github.com/user-attachments/files/24675546/win_arm64_installers.zip) |
+[Linux_x86-64](https://github.com/user-attachments/files/24675550/linux_libs.zip) |
+[Linux_ARM64](https://github.com/user-attachments/files/24675551/linux_arm64_libs.zip)
+
+***
+
+**Previous builds:**
+* Build 3.0.1.20
 [Windows](https://github.com/user-attachments/files/22235308/win_installers.zip) |
 [Windows_ARM64](https://github.com/user-attachments/files/22235342/win_arm64_installers.zip) |
 [Linux_x86-64](https://github.com/user-attachments/files/22235351/linux_libs.zip) |
 [Linux_ARM64](https://github.com/user-attachments/files/22235364/linux_arm64_libs.zip)
 
-***
-
-**Previous builds:**
 * Build 3.0.1.19
 [Windows](https://github.com/user-attachments/files/21752207/win_installers.zip) |
 [Windows_ARM64](https://github.com/user-attachments/files/21752216/win_arm64_installers.zip) |
